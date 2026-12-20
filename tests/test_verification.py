@@ -16,9 +16,11 @@ def package(tmp_path: Path):
 
 def test_original_package_is_verified(tmp_path):
     source, manifest = package(tmp_path)
+    original = source.read_bytes()
     report = verify_package(manifest, source)
     assert report.status == "VERIFIED"
     assert report.metrology_status == "NOT_EVALUATED"
+    assert source.read_bytes() == original
 
 
 def test_modified_source_fails_hash_check(tmp_path):

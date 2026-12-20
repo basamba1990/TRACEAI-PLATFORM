@@ -23,5 +23,6 @@ Les tests utilisent des fichiers synthétiques créés dans des répertoires tem
 | version logicielle incohérente | `FAILED` |
 | preuve source manquante | `INCOMPLETE` |
 | résultats comparés différents | anomalie `RESULT_MISMATCH` |
+| données CSV dupliquées | rejet structurel par la validation existante |
 
 La couverture de validation CSV existante continue de s’exécuter avec les tests de la fondation. Ces tests vérifient des contrôles techniques et ne constituent pas une validation métrologique.
