@@ -1,5 +1,11 @@
 # TRACEAI — CHANGELOG
 
+## 2026-12-20 — Phase 2 preparation
+
+- Added six sourced Markdown documents under `docs/phase2/` for the temperature experiment protocol, measurement model, uncertainty model, decision rule, data contract and independent review.
+- Recorded official BIPM/JCGM, ILAC, ISO and NIST references without claiming validation, accreditation, certification or ISO/IEC 17025 conformity.
+- Kept all metrology approval gates open; no calculations, tolerances, coverage factors or PASS/FAIL decisions were added.
+
 ## 2026-12-20 — Phase 1.1
 
 - Fixed manifest source-overwrite vulnerability for identical, resolved and symbolic-link paths.

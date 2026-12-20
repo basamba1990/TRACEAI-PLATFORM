@@ -84,3 +84,7 @@ Changes to the measurand, instruments, correction model, uncertainty model, tole
 ## 8. Phase 1.1 implementation disposition
 
 The Phase 1.1 code changes address software integrity and input-validation controls only. GAP-001 through GAP-017 remain `OPEN` or `PENDING`; no metrological approval is implied by the tests. The accepted `degC` value is a provisional parser contract and is not a statement that the experimental protocol, measurand or unit conversion policy has been approved.
+
+## 9. Phase 2 preparation disposition
+
+The six documents in `docs/phase2/` prepare proposals and review questions for the temperature experiment. They do not resolve or approve GAP-001 through GAP-017. In particular, no experimental value, certificate, tolerance, coverage factor, independence assumption, metrological calculation or PASS/FAIL rule has been introduced. The approval record remains unchanged.

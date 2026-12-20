@@ -6,3 +6,5 @@
 - CSV field names, duplicate identity and malformed-row policies remain software-level behavior pending protocol approval.
 - A valid structure does not establish measurement accuracy, calibration validity, traceability or conformity.
 - Tests use synthetic software fixtures only and do not constitute experimental validation.
+- The Phase 2 documents are proposals for examination; the measurand, setup, instruments, certificates, acquisition parameters, uncertainty contributions and decision rule remain unapproved unless explicitly recorded later.
+- The LAME questions document prepares a possible independent review; it does not record LAME contact, acceptance or partnership.

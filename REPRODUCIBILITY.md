@@ -3,7 +3,7 @@
 ## Repository state
 
 - Repository: `basamba1990/TRACEAI-PLATFORM`
-- Initial commit for Phase 1.1: `8ddc2ef`
+- Phase 1.1 baseline commit: `e5278a6`
 - Branch: `main`
 - Working tree before changes: clean and synchronized with `origin/main`
 
@@ -31,3 +31,7 @@ Observed source SHA-256:
 ```
 
 The same source/output path was rejected with CLI exit code `2`; the source bytes remained identical. The source is read in binary mode for hashing and is not modified.
+
+## Phase 2 documentation boundary
+
+The Phase 2 preparation adds Markdown documentation only. Reproducing the documentation commit does not execute an experiment and does not enable metrology calculations or PASS/FAIL decisions. The six documents under `docs/phase2/` remain proposals pending technical and independent review.
