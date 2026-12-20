@@ -48,3 +48,12 @@
 - Temperature tolerances or guard bands.
 - PASS/FAIL conformity decisions.
 - Experimental validation, certification, API, UI or deployment.
+
+
+## Phase 6 — assurance d’agent (prototype local)
+
+- Prototype déterministe local : lecture allowlistée, addition, rapport et journal d’événements chaîné.
+- Tests de prototype : 8 tests ; tests totaux observés : 37 passés.
+- Démo locale : 13 événements, chaîne vérifiée, calcul 5 ; journaux non exhaustifs ne prouvent pas l’absence d’action.
+- Sept documents Phase 6 sous `docs/phase6/`.
+- Aucun modèle IA exécuté, stockage inviolable, signature, déploiement, certification ou décision métrologique. Le statut du commit est suivi dans Git.

@@ -1,5 +1,12 @@
 # TRACEAI — CHANGELOG
 
+## 2026-12-20 — Phase 6 (prototype local)
+
+- Ajout du prototype d’assurance d’agent local, de ses tests et de sept documents Phase 6.
+- 37 tests observés réussis ; démo avec fixture synthétique, 13 événements, somme 5 et chaîne conservée vérifiée.
+- Pas de preuve d’exhaustivité ni de déploiement/certification revendiqués.
+
+
 ## 2026-12-20 — Phase 5 initial AI assurance tranche
 
 - Added a minimal AI evidence contract with explicit synthetic train/validation/test splits and model artifact integrity checks.
