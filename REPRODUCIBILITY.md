@@ -43,3 +43,7 @@ The initial verifier is exercised with synthetic fixtures by the same `python3 -
 ## Phase 4 analytical benchmark
 
 The benchmark is evaluated by synthetic unit tests for both boundary values and the midpoint. Its parameters are serialized by `ThermalBenchmark1D.specification()`. This is a mathematical development reference, not an experimental or physical validation.
+
+## Phase 5 AI evidence
+
+The AI assurance tests use synthetic fixtures, explicitly separate train/validation/test metadata and a temporary placeholder artifact. The artifact hash is recomputed before comparison. No training or evaluation run is reproduced, and no model-quality conclusion is emitted.

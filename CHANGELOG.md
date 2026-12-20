@@ -1,5 +1,11 @@
 # TRACEAI — CHANGELOG
 
+## 2026-12-20 — Phase 5 initial AI assurance tranche
+
+- Added a minimal AI evidence contract with explicit synthetic train/validation/test splits and model artifact integrity checks.
+- Kept integrity, provenance, reproducibility, evaluation quality and limitations/risks as separate technical axes.
+- Added seven Phase 5 documents and four synthetic tests; no model quality or reliability claim was introduced.
+
 ## 2026-12-20 — Phase 4 initial scientific extension
 
 - Added a parameterized analytical 1D thermal benchmark for development and reproducibility studies.

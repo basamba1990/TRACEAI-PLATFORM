@@ -1,7 +1,7 @@
 # TRACEAI implementation status
 
 **Version:** 0.2.0 foundation
-**Status:** Phase 1.1 corrections implemented and tested; Phase 2 documentation prepared
+**Status:** Phases 1.1–5 initial tranches implemented/documented and tested where applicable
 **Metrology:** NOT_EVALUATED; approval gates remain open
 
 ## Implemented and tested
@@ -33,6 +33,12 @@
 - Added separate fields for integrity verification, computational verification, numerical verification, physical validation and reproducibility; all remain `NOT_EVALUATED`.
 - Added five Phase 4 documents covering the scientific verification scope, benchmark protocol, simulation provenance, numerical verification plan and physical-validation limits.
 - No CFD solver, experimental dataset, PINN, uncertainty calculation or physical-validation claim was added.
+
+## Phase 5 initial AI assurance tranche
+
+- Added `traceai.ai_assurance` for a minimal AI evidence contract, explicit synthetic data splits, model artifact identity and SHA-256 integrity inspection.
+- Added separate technical axes for integrity, provenance, reproducibility, evaluation quality and limitations/risks.
+- Added seven Phase 5 documents and synthetic tests; no model was trained and no evaluation metric or reliability conclusion was invented.
 
 ## Deliberately not implemented
 

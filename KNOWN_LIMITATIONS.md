@@ -12,3 +12,5 @@
 - Phase 3 technical statuses must not be interpreted as metrological conclusions; `metrology.status` remains `NOT_EVALUATED`.
 - The Phase 4 thermal case is an analytical mathematical benchmark only; it does not validate an industrial physical model or experimental setup.
 - Numerical convergence, discretization error, solver replay, physical validation and simulation datasets remain unimplemented and unevaluated.
+- Phase 5 checks only a minimal synthetic evidence contract and artifact integrity; it does not train or evaluate an AI model.
+- Reproducibility, evaluation quality, limitations/risks and model reliability remain unevaluated; no ISO/IEC 42001 or regulatory conformity is claimed.
