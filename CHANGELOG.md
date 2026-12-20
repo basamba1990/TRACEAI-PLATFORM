@@ -1,5 +1,14 @@
 # TRACEAI — CHANGELOG
 
+## 2026-12-20 — Phase 8 (prototype local de confiance)
+
+- Ajout d’une signature détachée Ed25519/DSSE, d’un vérificateur destinataire hors ligne et du CLI `traceai-trust`.
+- Ajout des documents d’architecture, d’identité, de signature, de gestion des clés, de politique de confiance, de test et du rapport d’implémentation sous `docs/phase8/`.
+- Le trust store refuse les statuts d’identité `VERIFIED` sans preuve; tests Phase 8 : 12 réussis, suite complète : 57 réussis.
+- `compileall`, `git diff --check` et smoke test producteur/destinataire réussis.
+- Identités et certificats fictifs; pas de validation de chaîne PKI, OCSP/CRL en ligne, horodatage fiable, certification ni validité scientifique revendiqués.
+- Modifications Phase 8 locales non commitées au moment de la rédaction.
+
 ## 2026-12-20 — Phase 7 (prototype d’échange local)
 
 - Ajout d’un producteur ZIP et vérificateur hors ligne basé sur JSON/RO-Crate 1.1 profilé et SHA-256.
@@ -53,3 +62,9 @@
 - Integrated the supplied non-metrological foundation archive.
 - Fixed an initial literal `\\n` syntax defect in `src/traceai/__init__.py`.
 - Added conservative CSV structural validation and initial tests.
+
+## 2026-12-20 — Phase 9 initial independent audit tranche
+
+- Added a separate package auditor that independently recomputes archive hashes and structural checks.
+- Added explicit audit conclusion statuses, divergence comparison, CLI, controlled anomaly tests, and seven Phase 9 documents.
+- Observed 60 tests passed; no certification, scientific validity, metrological conformity, or institutional independence is claimed.

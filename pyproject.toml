@@ -7,7 +7,7 @@ name = "traceai-foundation"
 dynamic = ["version"]
 description = "Local, non-metrological evidence primitives for TRACEAI"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = ["cryptography>=42.0.0"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
@@ -16,6 +16,8 @@ dev = ["pytest>=8"]
 traceai-evidence = "traceai.cli:main"
 traceai-verify = "traceai.verification_cli:main"
 traceai-package = "traceai.package_cli:main"
+traceai-trust = "traceai.trust_cli:main"
+traceai-independent-audit = "traceai.independent_audit_cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

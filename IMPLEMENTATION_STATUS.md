@@ -64,3 +64,20 @@
 - Vérificateur hors ligne en bibliothèque standard, sans extraction sur disque; contrôle de chemin, doublons, liens symboliques, tailles, versions et relations RO-Crate.
 - CLI `traceai-package create|verify`; 8 tests Phase 7, 45 tests de suite réussis lors du dernier lancement.
 - Comparaison des standards et sources dans `docs/phase7/TRACEAI_INTEROPERABILITY_RESEARCH.md`; aucune signature ou validation de vérité n’est fournie.
+
+## Phase 8 — identité, signature et chaîne de confiance (prototype expérimental)
+
+- Ajout de signatures détachées Ed25519/DSSE sur l’identifiant du paquet, le digest exact du manifeste, le signataire déclaré et les acteurs attribués; signature refusée si le paquet échoue aux contrôles Phase 7.
+- Ajout du vérificateur hors ligne et de `traceai-trust verify`; le destinataire épingle ses certificats publics et applique une allowlist de rôles ainsi qu’un état de révocation local.
+- Rapport distinct par axe : intégrité, signature, identité déclarée, autorisation, période du certificat, révocation, autorité et indépendance. Aucun score global.
+- Le trust store n’accepte que les statuts d’identité non vérifiés; aucun statut `VERIFIED` n’est permis sans infrastructure de preuve.
+- Tests Phase 8 : 12 réussis; suite complète observée le 2026-12-20 : 57 réussis. `compileall`, `git diff --check` et smoke test des CLI réussis.
+- Identités A/B et certificats auto-signés fictifs. Aucun chemin PKI, OCSP/CRL en ligne, horodatage RFC 3161, service de clés, rapport signé, certification ou validité scientifique n’est implémenté.
+- Les changements restent locaux et non commités; voir `docs/phase8/TRACEAI_PHASE8_IMPLEMENTATION_REPORT.md`.
+
+## Phase 9 — independent audit prototype
+
+- Added `traceai.independent_audit` and `traceai-independent-audit` for a distinct package-integrity audit path.
+- Added controlled clean/tampered-package tests and explicit `CONFIRMED`, `DISCREPANCY_FOUND`, `INSUFFICIENT_EVIDENCE`, `NOT_REPRODUCIBLE`, and `NOT_EVALUATED` statuses.
+- Seven Phase 9 documents added under `docs/phase9/`.
+- Full suite observed: 60 passed. This does not establish scientific truth, metrological conformity, certification, or actual organizational independence.
