@@ -57,3 +57,10 @@
 - Démo locale : 13 événements, chaîne vérifiée, calcul 5 ; journaux non exhaustifs ne prouvent pas l’absence d’action.
 - Sept documents Phase 6 sous `docs/phase6/`.
 - Aucun modèle IA exécuté, stockage inviolable, signature, déploiement, certification ou décision métrologique. Le statut du commit est suivi dans Git.
+
+## Phase 7 — échange et interopérabilité des preuves
+
+- Prototype local ZIP avec descripteur séparé du manifeste, métadonnées RO-Crate 1.1 profilées et contrôles SHA-256.
+- Vérificateur hors ligne en bibliothèque standard, sans extraction sur disque; contrôle de chemin, doublons, liens symboliques, tailles, versions et relations RO-Crate.
+- CLI `traceai-package create|verify`; 8 tests Phase 7, 45 tests de suite réussis lors du dernier lancement.
+- Comparaison des standards et sources dans `docs/phase7/TRACEAI_INTEROPERABILITY_RESEARCH.md`; aucune signature ou validation de vérité n’est fournie.

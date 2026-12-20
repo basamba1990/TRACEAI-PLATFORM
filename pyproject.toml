@@ -15,6 +15,7 @@ dev = ["pytest>=8"]
 [project.scripts]
 traceai-evidence = "traceai.cli:main"
 traceai-verify = "traceai.verification_cli:main"
+traceai-package = "traceai.package_cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

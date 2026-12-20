@@ -1,5 +1,13 @@
 # TRACEAI — CHANGELOG
 
+## 2026-12-20 — Phase 7 (prototype d’échange local)
+
+- Ajout d’un producteur ZIP et vérificateur hors ligne basé sur JSON/RO-Crate 1.1 profilé et SHA-256.
+- Ajout du CLI `traceai-package`, des tests d’altération/incomplétude et de sept documents Phase 7, dont une comparaison sourcée.
+- Suite complète observée : 45 tests réussis; smoke test synthétique `RECORDED` puis `VERIFIED`.
+- Aucune signature, identité/authenticité ni validité scientifique revendiquée.
+
+
 ## 2026-12-20 — Phase 6 (prototype local)
 
 - Ajout du prototype d’assurance d’agent local, de ses tests et de sept documents Phase 6.
