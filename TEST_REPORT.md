@@ -1,23 +1,28 @@
 # TRACEAI — TEST_REPORT
 
-Date: 2026-12-19
+Date: 2026-12-20
 
-## Environment
+## Clean environment
 
-- Python: 3.12
-- Pytest: installed through the project development extra
-- Execution: local sandbox
+A new virtual environment was created at `/tmp/traceai_phase11_venv`; the package was installed with:
 
-## Results
-
-```text
-7 passed in 0.02s
+```bash
+python -m pip install -e ".[dev]"
 ```
 
-The seven tests cover SHA-256 hashing, source preservation, manifest round-trip, missing source handling, missing-unit inconclusive status, valid CSV structural validation with `NOT_EVALUATED` metrology status, and duplicate/invalid timestamp/numeric reporting.
+## Unit and integration-style test result
 
-## CLI smoke test
+```text
+...............                                                          [100%]
+15 passed in 0.06s
+```
 
-A synthetic file labelled `SYNTHETIC` was processed successfully. The generated manifest retained the source hash and returned `metrology.status = NOT_EVALUATED`.
+The tests cover SHA-256, source preservation, manifest round-trip, missing source, same/resolved/symbolic-link output conflicts, missing and invalid units, explicit `degC`, empty CSVs, repeated/extra columns, malformed rows, invalid encoding, NaN/Infinity, invalid timestamps, duplicate records and deterministic reports.
 
-This is a software test only. It is not experimental validation or metrological approval.
+## CLI checks
+
+A synthetic CSV was processed with `traceai-evidence`; the manifest reported software version `0.2.0`, manifest schema `traceai.evidence-manifest/0.1.0` and metrology status `NOT_EVALUATED`.
+
+The CLI rejected a same-path source/output request with exit code `2`, and the original source hash and bytes remained unchanged.
+
+These are software tests only. They are not experimental validation or metrological approval.

@@ -80,3 +80,7 @@ No metrological approval is recorded in this version.
 ## 7. Change control
 
 Changes to the measurand, instruments, correction model, uncertainty model, tolerance or decision rule require a new versioned protocol and execution. Prior evidence must remain reproducible against its original versions.
+
+## 8. Phase 1.1 implementation disposition
+
+The Phase 1.1 code changes address software integrity and input-validation controls only. GAP-001 through GAP-017 remain `OPEN` or `PENDING`; no metrological approval is implied by the tests. The accepted `degC` value is a provisional parser contract and is not a statement that the experimental protocol, measurand or unit conversion policy has been approved.

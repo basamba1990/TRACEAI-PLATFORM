@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "traceai-foundation"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Local, non-metrological evidence primitives for TRACEAI"
 requires-python = ">=3.10"
 dependencies = []
@@ -20,3 +20,6 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.setuptools.dynamic]
+version = {attr = "traceai.version.__version__"}

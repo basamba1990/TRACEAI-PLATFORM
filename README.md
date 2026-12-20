@@ -20,4 +20,4 @@ report = validate_csv("measurements.csv", declared_temperature_unit="degC")
 print(report.to_dict())
 ```
 
-A structurally valid file is not a metrologically validated measurement. The implementation remains `NOT_EVALUATED` until the measurement model, uncertainty model and decision rule are formally approved.
+The provisional structural contract accepts only `degC`; no conversion is performed. A structurally valid file is not a metrologically validated measurement. The implementation remains `NOT_EVALUATED` until the measurement model, uncertainty model and decision rule are formally approved.

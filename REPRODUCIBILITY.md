@@ -3,28 +3,31 @@
 ## Repository state
 
 - Repository: `basamba1990/TRACEAI-PLATFORM`
-- Starting commit: `efc7c58033c4239b46560878261b35e1dcebf1cc`
+- Initial commit for Phase 1.1: `8ddc2ef`
 - Branch: `main`
-- Working tree at audit start: empty application tree
+- Working tree before changes: clean and synchronized with `origin/main`
 
-## Installation
-
-```bash
-python3 -m pip install -e ".[dev]"
-```
-
-## Tests
+## Clean installation
 
 ```bash
-python3 -m pytest -q
+python3 -m venv /tmp/traceai_phase11_venv
+. /tmp/traceai_phase11_venv/bin/activate
+python -m pip install -e ".[dev]"
+python -m pytest -q
 ```
 
-Observed result: `7 passed in 0.02s`.
+Observed result: `15 passed in 0.06s`.
 
-## CLI
+## CLI smoke test
 
 ```bash
-traceai-evidence path/to/original.csv --output evidence/manifest.json
+traceai-evidence /tmp/traceai_phase11_cli/SYNTHETIC.csv --output /tmp/traceai_phase11_cli/manifest.json
 ```
 
-The source file is read in binary mode for hashing and is not modified. Hash equality is evidence of byte identity relative to the manifest only; it does not establish authorship, accuracy, calibration validity or conformity.
+Observed source SHA-256:
+
+```text
+6fc56fb541f1eb73f95068e91c71c890f5d7202526f182bd2b994c72fcc4c4ae
+```
+
+The same source/output path was rejected with CLI exit code `2`; the source bytes remained identical. The source is read in binary mode for hashing and is not modified.
