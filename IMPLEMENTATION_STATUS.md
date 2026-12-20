@@ -27,6 +27,13 @@
 - Added `traceai-verify` and synthetic tests; the verifier does not call the manifest-producing hash function.
 - Technical statuses are limited to `VERIFIED`, `FAILED`, `INCOMPLETE` and `NOT_EVALUATED`; they are not metrology decisions.
 
+## Phase 4 initial scientific extension
+
+- Added a lightweight analytical 1D thermal benchmark descriptor with explicit equation, domain, boundary conditions, parameters and reference solution.
+- Added separate fields for integrity verification, computational verification, numerical verification, physical validation and reproducibility; all remain `NOT_EVALUATED`.
+- Added five Phase 4 documents covering the scientific verification scope, benchmark protocol, simulation provenance, numerical verification plan and physical-validation limits.
+- No CFD solver, experimental dataset, PINN, uncertainty calculation or physical-validation claim was added.
+
 ## Deliberately not implemented
 
 - Calibration corrections.

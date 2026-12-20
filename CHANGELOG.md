@@ -1,5 +1,11 @@
 # TRACEAI — CHANGELOG
 
+## 2026-12-20 — Phase 4 initial scientific extension
+
+- Added a parameterized analytical 1D thermal benchmark for development and reproducibility studies.
+- Recorded the five scientific verification dimensions separately and kept each at `NOT_EVALUATED`.
+- Added five Phase 4 documents; no CFD platform, experimental validation or physical claim was introduced.
+
 ## 2026-12-20 — Phase 3 initial verification tranche
 
 - Added modular independent technical verification for manifest structure, provenance, SHA-256 and version consistency.

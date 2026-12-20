@@ -10,3 +10,5 @@
 - The LAME questions document prepares a possible independent review; it does not record LAME contact, acceptance or partnership.
 - Phase 3 verification is an initial technical tranche; independence is partial and multi-file provenance, certificate evidence and replay are not yet implemented.
 - Phase 3 technical statuses must not be interpreted as metrological conclusions; `metrology.status` remains `NOT_EVALUATED`.
+- The Phase 4 thermal case is an analytical mathematical benchmark only; it does not validate an industrial physical model or experimental setup.
+- Numerical convergence, discretization error, solver replay, physical validation and simulation datasets remain unimplemented and unevaluated.

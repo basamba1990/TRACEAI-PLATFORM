@@ -39,3 +39,7 @@ The Phase 2 preparation adds Markdown documentation only. Reproducing the docume
 ## Phase 3 verification
 
 The initial verifier is exercised with synthetic fixtures by the same `python3 -m pytest -q` command. The `traceai-verify` command reads a manifest and source without modifying either file.
+
+## Phase 4 analytical benchmark
+
+The benchmark is evaluated by synthetic unit tests for both boundary values and the midpoint. Its parameters are serialized by `ThermalBenchmark1D.specification()`. This is a mathematical development reference, not an experimental or physical validation.
