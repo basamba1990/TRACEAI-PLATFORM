@@ -4,7 +4,7 @@
 
 ## État initial
 
-Branche locale `main`, après commit Phase 6 `e02b031`, lequel était en avance d’un commit sur `origin/main` au début de cette phase. L’historique Git contient les commits réels; aucun push n’était encore effectué lors de la rédaction de cette version.
+Branche locale `main`, après commit Phase 6 `e02b031`, lequel était en avance d’un commit sur `origin/main` au début de cette phase. État final : le commit Phase 7 `648e2a107251295ff4d46299af822d69490a9dcc` a été poussé vers `origin/main`; la référence distante et locale concordent et l’arbre de travail est propre au moment de la vérification.
 
 ## Réalisations
 
