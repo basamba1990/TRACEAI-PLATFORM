@@ -8,3 +8,5 @@
 - Tests use synthetic software fixtures only and do not constitute experimental validation.
 - The Phase 2 documents are proposals for examination; the measurand, setup, instruments, certificates, acquisition parameters, uncertainty contributions and decision rule remain unapproved unless explicitly recorded later.
 - The LAME questions document prepares a possible independent review; it does not record LAME contact, acceptance or partnership.
+- Phase 3 verification is an initial technical tranche; independence is partial and multi-file provenance, certificate evidence and replay are not yet implemented.
+- Phase 3 technical statuses must not be interpreted as metrological conclusions; `metrology.status` remains `NOT_EVALUATED`.

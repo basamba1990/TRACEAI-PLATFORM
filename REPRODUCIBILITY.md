@@ -35,3 +35,7 @@ The same source/output path was rejected with CLI exit code `2`; the source byte
 ## Phase 2 documentation boundary
 
 The Phase 2 preparation adds Markdown documentation only. Reproducing the documentation commit does not execute an experiment and does not enable metrology calculations or PASS/FAIL decisions. The six documents under `docs/phase2/` remain proposals pending technical and independent review.
+
+## Phase 3 verification
+
+The initial verifier is exercised with synthetic fixtures by the same `python3 -m pytest -q` command. The `traceai-verify` command reads a manifest and source without modifying either file.

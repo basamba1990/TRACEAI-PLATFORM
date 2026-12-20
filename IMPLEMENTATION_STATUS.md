@@ -21,6 +21,12 @@
 - The documents are sourced to official BIPM/JCGM, ILAC, ISO and NIST pages and explicitly distinguish documented facts, TRACEAI proposals, unknowns, review items and approvals.
 - No metrology calculation, calibration correction, coverage factor, tolerance, guard band or PASS/FAIL decision was implemented.
 
+## Phase 3 initial verification tranche
+
+- Added an independent technical verifier for manifest structure, source provenance, SHA-256, version consistency and canonical result comparison.
+- Added `traceai-verify` and synthetic tests; the verifier does not call the manifest-producing hash function.
+- Technical statuses are limited to `VERIFIED`, `FAILED`, `INCOMPLETE` and `NOT_EVALUATED`; they are not metrology decisions.
+
 ## Deliberately not implemented
 
 - Calibration corrections.

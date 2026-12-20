@@ -1,5 +1,11 @@
 # TRACEAI — CHANGELOG
 
+## 2026-12-20 — Phase 3 initial verification tranche
+
+- Added modular independent technical verification for manifest structure, provenance, SHA-256 and version consistency.
+- Added canonical comparison scaffolding and the `traceai-verify` CLI.
+- Added synthetic tests and documented independence limitations; no metrology calculation or PASS/FAIL decision was added.
+
 ## 2026-12-20 — Phase 2 preparation
 
 - Added six sourced Markdown documents under `docs/phase2/` for the temperature experiment protocol, measurement model, uncertainty model, decision rule, data contract and independent review.
